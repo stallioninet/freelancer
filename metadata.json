@@ -1,0 +1,7 @@
+{
+  "name": "AI Freelancer Platform",
+  "description": "A modern web application mimicking a freelancer platform like Freelancer.com, featuring an AI-powered project creation tool using the Gemini API. Users can browse projects and freelancers, view a dashboard with statistics, and generate detailed project descriptions from simple ideas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

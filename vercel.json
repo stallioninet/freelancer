@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/services/(.*).js", "destination": "/services/$1.ts" },
+    { "source": "/(.*).js", "destination": "/$1.tsx" },
+    { "source": "/(.*).js", "destination": "/$1.ts" },
+    {
+      "source": "/((?!.*\\.).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
